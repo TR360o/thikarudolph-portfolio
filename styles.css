@@ -274,6 +274,13 @@ h1, h2, p, figure { margin: 0; }
 .module-row { display: flex; gap: 8px; }
 .module-column { flex: var(--column-width) 1 0; min-width: 0; }
 
+.button-module {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
 .project-button {
   background: var(--ink);
   border-radius: 100px;
